@@ -48,3 +48,30 @@ Preserved
 *System-Anchored, Rule-Led Governance & Evolving Network*
 
 **Creation Must Evolve.**
+
+
+## FIRST-0002
+
+Date:
+22 Nov 2026
+
+Event:
+First recorded Medium profile follower for SARGEN™.
+
+Account displayed:
+Красимир Банчев (@kbantchev)
+
+Related activity:
+The same account also subscribed to receive email notifications for SARGEN™ stories, according to the Medium notification received by the publisher.
+
+Platform:
+Medium
+
+Significance:
+This records the first follower milestone in the public audience history of SARGEN™. It marks an early step in readers choosing to follow the publication and receive notifications about future stories.
+
+Record boundary:
+This entry records the activity displayed in Medium notifications. It does not certify the account holder's identity, authenticity, nationality, or the depth of their engagement. The account remains subject to ordinary observation and verification.
+
+Status:
+Preserved
