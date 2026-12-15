@@ -1075,3 +1075,50 @@ Published
 
 Version:
 v1.0
+
+
+## Milestone 34
+
+Date:
+15 Dec 2026
+
+Event:
+Publication of PUB-0034 on Medium.
+
+Article Sequence:
+Article-34
+
+Title:
+Why Responsibility Scales Better Than Control
+
+Platform:
+Medium
+
+Link:
+https://medium.com/@sargen.india/why-responsibility-scales-better-than-control-fb299c98003f
+
+Phase:
+Phase-6 — Human System
+
+Thematic Focus:
+Governance Maturity and Distributed Responsibility
+
+Story Preview:
+As organizations grow, responsibility must grow with them. Discover why mature governance balances control, authority and accountability.
+
+Significance:
+This publication develops the Human System discussion by examining how responsibility must grow with an organization without treating control as something to eliminate. It explains the limits of relying on increasing approvals and direct supervision as organizational complexity grows. It distinguishes task assignment from outcome ownership, establishes the need to align responsibility with appropriate authority, and explains how accountability preserves institutional discipline while decisions are distributed. Governance maturity is presented as the ability to maintain appropriate oversight while enabling people to act responsibly within clear boundaries.
+
+Central distinction:
+Control is not eliminated. Governance matures so responsibility can be distributed with clear authority and accountability, enabling sustainable organizational growth.
+
+Relationship to Articles 31–33:
+Article-31 examines the preservation of human contribution and institutional continuity as people change. Article-32 examines trust through decisions and consistency. Article-33 examines the system conditions that support human capability and responsible contribution. Article-34 advances the Human System discussion by examining how responsibility, authority, accountability, and appropriate control work together as organizations grow.
+
+Record boundary:
+This publication contribution does not claim that control or supervision should be removed, that unrestricted authority is appropriate, or that distributed responsibility alone guarantees sustainable growth. It does not declare a new LOCKED philosophical or methodological principle.
+
+Status:
+Published
+Version:
+v1.0
