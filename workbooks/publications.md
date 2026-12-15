@@ -33,7 +33,7 @@ The Publication Register remains the source for official publication metadata. T
 
 ## Cross-Workbook Reconciliation
 
-For PUB-0023 through PUB-0032, corresponding contribution entries are present in the Identity, Methodology, and Philosophy workbooks. Their links are recorded above. This confirms repository-level cross-reference coverage; it does not independently certify that every historical detail from the four separate WORK chats has been migrated.
+For PUB-0023 through PUB-0034, corresponding contribution entries are present in the Identity, Methodology, and Philosophy workbooks. Their links are recorded above. This confirms repository-level cross-reference coverage; it does not independently certify that every historical detail from the four separate WORK chats has been migrated.
 
 ## Record Rules
 
@@ -321,3 +321,28 @@ Publication ID, date, title, and published status are verified against the canon
 - **Related Methodology entry:** [Methodology workbook](methodology.md) — PUB-0033.
 - **Related Philosophy entry:** [Philosophy workbook](philosophy.md) — PUB-0033.
 - **Notes / unresolved details:** Article-33 is the confirmed editorial sequence number; PUB-0033 is the permanent publication identifier. The contribution record does not establish a new LOCKED principle or formal method.
+
+
+### PUB-0034 — Why Responsibility Scales Better Than Control
+
+- **Publication ID:** PUB-0034
+- **Article sequence number:** Article-34
+- **Publication date:** 15 Dec 2026
+- **Platform:** Medium
+- **Phase / series:** Phase-6 — Human System
+- **Type / topic:** Article; responsibility, control, authority, accountability, governance maturity, organizational growth
+- **Public link:** https://medium.com/@sargen.india/why-responsibility-scales-better-than-control-fb299c98003f
+- **Story preview:** As organizations grow, responsibility must grow with them. Discover why mature governance balances control, authority and accountability.
+- **Medium topics:** Leadership; Management; Organizational Governance; Organizational Growth; Responsibility
+- **Status:** FINAL / PUBLISHED
+- **Version:** v1.0
+- **Central distinction:** Sustainable organizational growth does not require eliminating control. It requires governance mature enough to distribute responsibility while preserving clear authority and accountability.
+- **Central thesis:** Control remains necessary, but control alone cannot carry the full weight of organizational growth. Responsibility must develop alongside organizational size and complexity, supported by appropriate authority, clear boundaries, and accountability.
+- **Publication contribution summary:** Examines why increasing approvals and direct supervision alone cannot sustain organizational growth. It distinguishes task completion from outcome ownership, establishes the need to align authority with responsibility, and explains how accountability enables distributed decision-making without weakening institutional discipline. Governance maturity is presented as the ability to maintain appropriate control while allowing people to act responsibly within understood boundaries.
+- **Core conceptual progression:** Organizational Growth → Limits of Control-Only Supervision → Distributed Responsibility → Clear Authority → Accountability → Governance Maturity → Sustainable Scale
+- **Central closing distinction:** Control helps maintain order. Responsibility enables progress. Mature governance makes both work together.
+- **Relationship to Article-33:** Article-33 examines how systems create conditions for human capability and responsible contribution. Article-34 develops the governance relationship required for responsibility to be exercised at scale: clear authority, boundaries, accountability, and proportionate oversight.
+- **Related Identity entry:** [Identity workbook](identity.md) — PUB-0034.
+- **Related Methodology entry:** [Methodology workbook](methodology.md) — PUB-0034.
+- **Related Philosophy entry:** [Philosophy workbook](philosophy.md) — PUB-0034.
+- **Notes / unresolved details:** Article-34 is the confirmed editorial sequence number; PUB-0034 is the permanent publication identifier. Medium publication verified at the public link. This contribution record does not establish a new LOCKED principle or formal methodology.
